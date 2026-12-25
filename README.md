@@ -4,7 +4,7 @@
 > **José:** Da moto?
 > **Seguradora:** Do senhor. A moto está ótima.
 
-Jogo de ação em terceira pessoa, 3D low-poly, sobre um policial capoeirista que sofreu um acidente de moto e virou saci. Tragicomédia brasileira com exército soviético morto-vivo, repartição pública e muita voadora.
+FPS com luta, em 3D low-poly, sobre um policial capoeirista que sofreu um acidente de moto e virou saci. Tragicomédia brasileira com exército soviético morto-vivo, repartição pública e muita voadora.
 
 **Estado atual:** em pausa. O conceito e o roteiro estão prontos, e o desenvolvimento começa depois de outro projeto. Ainda não há nada jogável.
 
@@ -26,7 +26,8 @@ Na Nova Terra, mortos, bichos e lendas dividem a mesma cidade e a mesma fila. O 
 
 ## Como se joga
 
-- **Voadora:** o José só tem uma perna, então todo chute tira ele do chão. Acertou, quica no inimigo e emenda outra. Errou, cai.
+- **Tiro e chute:** primeira pessoa o tempo todo. Olhe para baixo e, no lugar das pernas, tem um redemoinho.
+- **Voadora:** o José só tem uma perna, então todo chute tira ele do chão. Acertou, quica no inimigo e emenda outra. Errou, cai, mas continua atirando do chão.
 - **Mesa da Dona Neide:** os chamados chegam, e não dá para atender todos. O que você ignora volta pior.
 - **Pecado:** lutar com estilo dá mais dano e menos controle. O Raptor absolve.
 - **QTE:** só nas lutas principais. Errar muda a coreografia, não mata.
@@ -34,7 +35,7 @@ Na Nova Terra, mortos, bichos e lendas dividem a mesma cidade e a mesma fila. O 
 ## Plano
 
 - [x] Conceito, elenco e roteiro
-- [ ] **Arena cinza:** cápsulas, cinco inimigos parados, só voadora, quique, queda e rasteira
+- [ ] **Arena cinza:** cápsulas, cinco inimigos parados, só tiro, voadora, quique, queda e rasteira
 - [ ] Uma finalização em QTE de 15 segundos, ainda sem arte
 - [ ] Um inimigo com modelo e animação finais
 - [ ] Turno 1 completo: abertura, 5 missões, 1 arena e 1 chefe
