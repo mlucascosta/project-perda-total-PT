@@ -28,6 +28,7 @@ Na Nova Terra, mortos, bichos e lendas dividem a mesma cidade e a mesma fila. O 
 
 - **Tiro e chute:** primeira pessoa o tempo todo. Olhe para baixo e, no lugar das pernas, tem um redemoinho.
 - **Voadora:** o José só tem uma perna, então todo chute tira ele do chão. Acertou, quica no inimigo e emenda outra. Errou, cai, mas continua atirando do chão.
+- **HUD de FPS antigo:** barra embaixo com o rosto do José, que reage a tudo. No lugar da vida, a Perda sobe de 0% até PERDA TOTAL.
 - **Mesa da Dona Neide:** os chamados chegam, e não dá para atender todos. O que você ignora volta pior.
 - **Pecado:** lutar com estilo dá mais dano e menos controle. O Raptor absolve.
 - **QTE:** só nas lutas principais. Errar muda a coreografia, não mata.
