@@ -1,0 +1,13 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Segredos
+.env
+.env.*
